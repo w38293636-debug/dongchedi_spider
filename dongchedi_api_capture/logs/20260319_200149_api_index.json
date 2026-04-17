@@ -1,0 +1,186 @@
+[
+  {
+    "url": "https://www.dongchedi.com/motor/ad/m/pc/group?aid=1839&app_name=auto_web_pc&group_type=headline",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_group_d73c365569aa.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {}}"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/m_api/conf?aid=1839&app_name=auto_web_pc&conf_key=agreement_update_announcement",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": -2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_conf_0e0516c684ba.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": \"{\\n \\\"title\\\": \\\"懂车帝经营主体变更通知\\\",\\n \\\"short_title\\\": \\\"经营主体变更\\\",\\n \\\"popup\\\": {\\n \\\"title\\\": \\\"平台经营者调整及协议更新公告\\\",\\n \\\"content\\\": [\\n {\\n \\\"text\\\": \\\"亲爱的用户：\\\",\\n \\\"type\\\": \\\"text\\\"\\n },\\n {\\n \\\"text\\\": \\\"根据业务开展的实际情况，自2023年12月12日起，懂车帝平台经营者将调整为重庆懂车帝科技有限公司。平台经营者变更不会影响懂车帝正常运营，请您放心使用！\\\",\\n \\\"type\\\": \\\"p\\\"\\n },\\n {\\n \\\"text\\\": \\\"平台据此对懂车帝用户协议及隐私政策（以下统称“协议”）进行更新，协议于2023年11月7日起发布并持续征求意见七日。如您对本次更新内容有任何疑问、意见或建议，可通过APP内“我的-用户反馈”进行反馈。征求意见期满后协议将公示七日。公示期满"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/rank_data_config?aid=1839&app_name=auto_web_pc",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 14,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_rank_data_config_e986e31eb2ea.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"score_type\": {\"data\": {\"options\": [{\"param\": \"score\", \"text\": \"总榜\"}, {\"text\": \"舒适榜\", \"param\": \"comfort\"}, {\"param\": \"appearance\", \"text\": \"外观榜\"}, {\"text\": \"配置榜\", \"param\": \"configuration\"}, {\"param\": \"control\", \"text\": \"操控榜\"}, {\"param\": \"power\", \"text\": \"动力榜\"}, {\"param\": \"space\", \"text\": \"空间榜\"}, {\"param\": \"interiors\", \"text\": \"内饰榜\"}]}, \"icon\": \"\", \"key\": \"score_type\", \"text\": \"懂车分榜单\"}, \"tab_list\": [{\"rank_data_type\": 20000, \"min_version"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/car_service/open_api/get_ip_city/?aid=1839&app_name=auto_web_pc",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_a8da84a4922f.json",
+    "preview": "{\"status\": 0, \"prompts\": \"操作成功\", \"data\": {\"city_name\": \"海口\", \"Latitude\": \"0.000000\", \"Longitude\": \"0.000000\"}, \"message\": \"success\"}"
+  },
+  {
+    "url": "https://www.dongchedi.com/tt-anti-token",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_tt-anti-token_9e5a797fa737.json",
+    "preview": "{\"code\": 2, \"errno\": 2, \"message\": \"User is not logined in!\", \"data\": {}}"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/ad/m/pc/group?aid=1839&app_name=auto_web_pc&group_type=button",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_group_b2a45091e28c.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {}}"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/searchpage/launcher/main/v1/?aid=1839&app_name=auto_web_pc",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": -6,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_be606eb39cf7.json",
+    "preview": "{\"message\": \"success\", \"data\": {\"dynamic_code\": {\"lua_search_hot\": \"\", \"lua_v5\": \"\"}, \"bottom_content\": [], \"rank_board\": [{\"rank_name\": \"热搜榜\", \"rank_code\": 0, \"tops\": [{\"title\": \"9月首周新能源销量分析\", \"description\": \"\", \"dark_serial_icon\": \"https://p3-dcd.byteimg.com/img/tos-cn-i-dcdx/a605057943bc0865e3a485a8592fbb8a~tplv-resize:0:0.image\", \"serial_icon\": \"https://p3-dcd.byteimg.com/img/tos-cn-i-dcdx/5ec91e02e46ccb23d3923cbeec010698~tplv-resize:0:0.image\", \"detail_url\": \"sslocal://search?growth_from=se"
+  },
+  {
+    "url": "https://www.dongchedi.com/ttwid/report_fingerprint/",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_d7aff3302130.json",
+    "preview": "{\"message\": \"callback success\", \"status_code\": 0}"
+  },
+  {
+    "url": "https://www.dongchedi.com/passport/account/info/v2/?aid=1839&app_name=auto_web_pc",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_035c939b647a.json",
+    "preview": "{\"data\": {\"description\": \"会话过期，请重新登录\", \"error_code\": 13, \"name\": \"account_info_error\", \"session_key\": \"5cc9a235d21d927006660e6e88a61d65\", \"user_id\": 0}, \"message\": \"error\"}"
+  },
+  {
+    "url": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=motor_pc&store=1",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_browser-settings_0cbebc86b942.json",
+    "preview": "{\"data\": {\"sample\": {\"sample_rate\": 1, \"include_users\": [], \"sample_granularity\": \"session\", \"rules\": [{\"name\": \"js_error\", \"enable\": true, \"sample_rate\": 1, \"conditional_sample_rules\": []}, {\"name\": \"http\", \"enable\": true, \"sample_rate\": 1, \"conditional_sample_rules\": [{\"sample_rate\": 0, \"filter\": {\"type\": \"and\", \"children\": [{\"type\": \"rule\", \"field\": \"payload.request.url\", \"op\": \"regex\", \"values\": [\"mcs.zijieapi.com\"]}]}}]}, {\"name\": \"performance\", \"enable\": true, \"sample_rate\": 1, \"conditiona"
+  },
+  {
+    "url": "https://vcs.zijieapi.com/vc/setting",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_setting_62b2049b2ad1.json",
+    "preview": "{\"common\": {\"period\": 5400000, \"alpha\": \"0.5\", \"retry_count\": 3, \"retry_interval\": 2000, \"rgb\": \"000000\", \"skip_launch\": 0, \"use_jsb_request\": 0, \"pre_create\": 0, \"request_encrypt\": 0, \"host\": {\"cn\": \"https://vcs.zijieapi.com/\", \"va\": \"https://vcs-va.byteoversea.com/\", \"sg\": \"https://vcs-sg.byteoversea.com/\", \"boe\": \"\", \"in\": \"\"}, \"back_up_host\": {\"cn\": \"https://vcs.zijieapi.com/\", \"va\": \"https://vcs-va.tiktokv.com/\", \"sg\": \"https://vcs-sg.tiktokv.com/\", \"boe\": \"\", \"in\": \"\"}, \"use_native_report\""
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/series/car_360_color_pic?aid=1839&app_name=auto_web_pc&series_id=280&city_name=%E5%8C%97%E4%BA%AC",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 4,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_car_360_color_pic_7987efe71a39.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"color_pic_list\": [{\"pic_list\": [{\"car_id\": 252187, \"sale_status\": 0, \"car_name\": \"全球30年荣耀款 e:HEV 2.0L 两驱智睿版\", \"year\": 2026, \"pics\": [\"http://p6-dcd.byteimg.com/img/tos-cn-i-dcdx/87dc3535f9564235b54360e2a47369aa~tplv-resize:1200:0.webp\", \"http://p1-dcd.byteimg.com/img/tos-cn-i-dcdx/a0b4bba912d8407eb318c53fdc2e406f~tplv-resize:1200:0.webp\", \"http://p9-dcd.byteimg.com/img/tos-cn-i-dcdx/bdfdf829d18544b0aedd70fe7bb1fa49~tplv-resize:1200:0.w"
+  },
+  {
+    "url": "https://datasail-cn-beijing.dcarapi.com/webid",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_webid_81d9a2f56b6d.json",
+    "preview": "{\"e\": 0, \"web_id\": \"7618935707253474831\"}"
+  },
+  {
+    "url": "https://vcs.snssdk.com/vc/setting",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_setting_1f1d405cc740.json",
+    "preview": "{\"common\": {\"period\": 5400000, \"alpha\": \"0.5\", \"retry_count\": 3, \"retry_interval\": 2000, \"rgb\": \"000000\", \"skip_launch\": 0, \"use_jsb_request\": 0, \"pre_create\": 0, \"request_encrypt\": 0, \"host\": {\"cn\": \"https://vcs.zijieapi.com/\", \"va\": \"https://vcs-va.byteoversea.com/\", \"sg\": \"https://vcs-sg.byteoversea.com/\", \"boe\": \"\", \"in\": \"\"}, \"back_up_host\": {\"cn\": \"https://vcs.zijieapi.com/\", \"va\": \"https://vcs-va.tiktokv.com/\", \"sg\": \"https://vcs-sg.tiktokv.com/\", \"boe\": \"\", \"in\": \"\"}, \"use_native_report\""
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/series/car_list?aid=1839&app_name=auto_web_pc&series_id=280&city_name=%E5%8C%97%E4%BA%AC",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 11,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_car_list_ede3d3192cac.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"tab_list\": [{\"tab_key\": \"online_all\", \"tab_text\": \"在售\", \"data\": [{\"type\": \"1137\", \"info\": {\"name\": \"2026款-本田CR-V / 汽油\", \"hot_car_tag\": 0, \"new_car_tag\": 0, \"owner_price_num\": 0, \"app_new_version_style\": false, \"picture_count\": 0, \"config_enable\": false, \"car_page_enable\": false}}, {\"type\": \"1115\", \"info\": {\"id\": 252181, \"name\": \"全球30年荣耀款 240TURBO CVT两驱活力5座版\", \"car_name\": \"全球30年荣耀款 240TURBO CVT两驱活力5座版\", \"car_id\": 252181, \"brand_name\": \""
+  },
+  {
+    "url": "https://datasail-cn-beijing.dcarapi.com/list",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_list_75de4f12850c.json",
+    "preview": "{\"e\": 0, \"sc\": 6, \"tc\": 6}"
+  },
+  {
+    "url": "https://sso.toutiao.com/check_login/?service=https:%2F%2Fwww.dongchedi.com%2Fauto%2Fseries%2F280&aid=1839&account_sdk_source=sso",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_9783915a5953.json",
+    "preview": "{\"description\": \"\", \"error_code\": 0, \"has_login\": false}"
+  },
+  {
+    "url": "https://restapi.amap.com/v3/geocode/regeo?aid=1839&app_name=auto_web_pc&key=88db9775ba89ac7e7afafbecd43b96e7&location=0%2C0",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "score": 0,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_regeo_b909414cd833.json",
+    "preview": "{\"status\": \"1\", \"info\": \"OK\", \"infocode\": \"10000\", \"regeocode\": {\"formatted_address\": [], \"addressComponent\": {\"country\": [], \"province\": [], \"city\": [], \"citycode\": [], \"district\": [], \"adcode\": [], \"township\": [], \"towncode\": [], \"streetNumber\": {\"street\": [], \"number\": [], \"location\": \"0,0\", \"direction\": [], \"distance\": []}}, \"pois\": [], \"roads\": [], \"roadinters\": [], \"aois\": []}}"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/car_service/open_api/get_city_name/?aid=1839&app_name=auto_web_pc&city_name=%E6%B5%B7%E5%8F%A3",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_0edbb3966295.json",
+    "preview": "{\"status\": 0, \"prompts\": \"操作成功\", \"data\": {\"city_name\": \"海口\", \"match\": true}, \"message\": \"success\"}"
+  },
+  {
+    "url": "https://sso.toutiao.com/check_login/?service=https:%2F%2Fwww.dongchedi.com%2Fauto%2Fseries%2F280%3FcityName%3D%25E6%25B5%25B7%25E5%258F%25A3&aid=1839&account_sdk_source=sso",
+    "status": 200,
+    "content_type": "application/json",
+    "score": 2,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_api_49d88aa57f94.json",
+    "preview": "{\"description\": \"\", \"error_code\": 0, \"has_login\": false}"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/series/car_360_color_pic?aid=1839&app_name=auto_web_pc&series_id=280&city_name=%E6%B5%B7%E5%8F%A3",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 4,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_car_360_color_pic_9928690006d0.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"color_pic_list\": [{\"pic_list\": [{\"car_id\": 252187, \"sale_status\": 0, \"car_name\": \"全球30年荣耀款 e:HEV 2.0L 两驱智睿版\", \"year\": 2026, \"pics\": [\"http://p6-dcd.byteimg.com/img/tos-cn-i-dcdx/87dc3535f9564235b54360e2a47369aa~tplv-resize:1200:0.webp\", \"http://p1-dcd.byteimg.com/img/tos-cn-i-dcdx/a0b4bba912d8407eb318c53fdc2e406f~tplv-resize:1200:0.webp\", \"http://p9-dcd.byteimg.com/img/tos-cn-i-dcdx/bdfdf829d18544b0aedd70fe7bb1fa49~tplv-resize:1200:0.w"
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/series/car_list?aid=1839&app_name=auto_web_pc&series_id=280&city_name=%E6%B5%B7%E5%8F%A3",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 11,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_car_list_7bc4a63f5414.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"tab_list\": [{\"tab_key\": \"online_all\", \"tab_text\": \"在售\", \"data\": [{\"type\": \"1137\", \"info\": {\"name\": \"2026款-本田CR-V / 汽油\", \"hot_car_tag\": 0, \"new_car_tag\": 0, \"owner_price_num\": 0, \"app_new_version_style\": false, \"picture_count\": 0, \"config_enable\": false, \"car_page_enable\": false}}, {\"type\": \"1115\", \"info\": {\"id\": 252181, \"name\": \"全球30年荣耀款 240TURBO CVT两驱活力5座版\", \"car_name\": \"全球30年荣耀款 240TURBO CVT两驱活力5座版\", \"car_id\": 252181, \"brand_name\": \""
+  },
+  {
+    "url": "https://www.dongchedi.com/motor/pc/car/series/car_dealer_price?aid=1839&app_name=auto_web_pc&car_ids=252181%2C251319%2C252182%2C252183%2C252185%2C252186%2C252016%2C252189%2C252187%2C252188&city_name=%E6%B5%B7%E5%8F%A3",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "score": 4,
+    "saved_file": "E:\\python-study\\dongchedi_spider\\dongchedi_api_capture\\raw_json\\20260319_200149_car_dealer_price_85ce10f7cfca.json",
+    "preview": "{\"prompts\": \"\", \"status\": 0, \"message\": \"success\", \"data\": {\"252186\": {\"dealer_price\": \"16.99万\", \"has_dealer_price\": true, \"official_price\": \"20.99万\", \"has_official_price\": true, \"cut_price\": \"4.00万\", \"has_cut_price\": true, \"car_name\": \"全球30年荣耀款 e:HEV 2.0L 两驱智享版\", \"year\": 2026, \"sale_status\": 0, \"series_id\": 280, \"series_name\": \"本田CR-V\"}, \"252189\": {\"dealer_price\": \"18.99万\", \"has_dealer_price\": true, \"official_price\": \"22.99万\", \"has_official_price\": true, \"cut_price\": \"4.00万\", \"has_cut_price\": t"
+  }
+]

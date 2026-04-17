@@ -1,0 +1,6 @@
+{
+  "code": 2,
+  "errno": 2,
+  "message": "User is not logined in!",
+  "data": {}
+}

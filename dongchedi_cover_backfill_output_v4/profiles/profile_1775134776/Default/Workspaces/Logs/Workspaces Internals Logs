@@ -1,0 +1,6 @@
+{"logTime": "0402/125947", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-04-02T12:59:47.967Z"}}
+{"logTime": "0402/125947", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-04-02T12:59:47.967Z"}}
+{"logTime": "0402/125947", {"lineNo":0,"logLevel":2,"message":"Migrate_MaybeHavePrefs: Migrate_MaybeHavePrefs","source":"Workspace Migration","timestamp":"2026-04-02T12:59:47.967Z"}}
+{"logTime": "0402/125947", {"lineNo":0,"logLevel":2,"message":"Migrate_Schedule: Migrate_Schedule","source":"Workspace Migration","timestamp":"2026-04-02T12:59:47.967Z"}}
+{"logTime": "0402/125947", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-04-02T12:59:47.967Z"}}
+{"logTime": "0402/131527", {"lineNo":0,"logLevel":2,"message":"WorkspaceManager: count of workspaces on close: 0","source":"Fluid Local Collaborator","timestamp":"2026-04-02T13:15:27.246Z"}}

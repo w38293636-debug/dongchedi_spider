@@ -1,0 +1,34 @@
+{
+  "timestamp": "20260320_105138",
+  "input_files": {
+    "models_csv": "E:\\python-study\\dongchedi_spider\\dongchedi_all_models_output_v2\\logs\\20260319_225348_all_models_master.csv",
+    "images_csv": "E:\\python-study\\dongchedi_spider\\dongchedi_all_models_output_v2\\logs\\20260319_225348_all_model_images_long.csv"
+  },
+  "models_report": {
+    "rows_before_clean": 86307,
+    "rows_after_clean": 86256,
+    "removed_rows": 51,
+    "bad_brand_name_count": 0,
+    "null_brand_id": 0,
+    "null_brand_name": 0,
+    "null_series_name": 0,
+    "null_car_name": 0,
+    "null_cover_url_before_fill": 0,
+    "unique_brand_id_count": 590,
+    "unique_brand_name_count": 590,
+    "unique_series_count": 6887,
+    "unique_car_count": 86256
+  },
+  "images_report": {
+    "rows_before_clean": 1018334,
+    "rows_after_clean": 1014625,
+    "removed_rows": 3709,
+    "unique_car_count": 5795,
+    "unique_image_count": 980922
+  },
+  "cover_report": {
+    "cover_rows": 86256,
+    "cover_not_empty": 5791,
+    "cover_empty": 80465
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "index": 41,
+    "length": 354045,
+    "score": 16,
+    "preview": "{\"props\":{\"pageProps\":{\"_pageType\":\"new\",\"_pageClassName\":\"tw-overflow-hidden\",\"_pageBackToTopBtnBottom\":56,\"seriesId\":\"280\",\"cityName\":\"海口\",\"isFollowCar\":false,\"seriesName\":\"本田CR-V\",\"seriesColorList\":[{\"pic_list\":[{\"car_id\":252187,\"car_name\":\"全球30年荣耀款 e:HEV 2.0L 两驱智睿版\",\"year\":2026,\"sale_status\":0,\"pics\":[\"tos-cn-i-dcdx/87dc3535f9564235b54360e2a47369aa\",\"tos-cn-i-dcdx/a0b4bba912d8407eb318c53fdc2e406f\",\"tos-cn-i-dcdx/bdfdf829d18544b0aedd70fe7bb1fa49\",\"tos-cn-i-dcdx/a60bbfff4bc0472c8595b82b12d425e"
+  },
+  {
+    "index": 6,
+    "length": 225,
+    "score": 2,
+    "preview": "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-138671306-1');"
+  },
+  {
+    "index": 7,
+    "length": 1639,
+    "score": 0,
+    "preview": ";(function (w, d, u, b, n, pc, ga, ae, po, s, p, e, t, pp) {pc = 'precollect';ga = 'getAttribute';ae = 'addEventListener';po = 'PerformanceObserver';s = function (m) {p = [].slice.call(arguments);p.push(Date.now(), location.href);(m == pc ? s.p.a : s.q).push(p)};s.q = [];s.p = { a: [] };w[n] = s;e = document.createElement('script');e.src = u + '?bid=' + b + '&globalName=' + n;e.crossOrigin = u.indexOf('sdk-web') > 0 ? 'anonymous' : 'use-credentials';d.getElementsByTagName('head')[0].appendChild("
+  },
+  {
+    "index": 9,
+    "length": 446,
+    "score": 0,
+    "preview": "(function(win, export_obj) { win['LogAnalyticsObject'] = export_obj; if (!win[export_obj]) { function _collect() { _collect.q.push(arguments); } _collect.q = _collect.q || []; win[export_obj] = _collect; } win[export_obj].l = +new Date(); })(window, 'collectEvent');"
+  },
+  {
+    "index": 4,
+    "length": 372,
+    "score": 0,
+    "preview": "var _hmt = _hmt || []; (function() { var hm = document.createElement(\"script\"); hm.src = \"https://hm.baidu.com/hm.js?3e79ab9e4da287b5752d8048743b95e6\"; var s = document.getElementsByTagName(\"script\")[0]; s.parentNode.insertBefore(hm, s); })();"
+  }
+]

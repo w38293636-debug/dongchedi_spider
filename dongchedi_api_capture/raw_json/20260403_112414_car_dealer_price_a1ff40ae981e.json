@@ -1,0 +1,20 @@
+{
+  "prompts": "",
+  "status": 0,
+  "message": "success",
+  "data": {
+    "50578": {
+      "dealer_price": "暂无报价",
+      "has_dealer_price": false,
+      "official_price": "24.29万",
+      "has_official_price": true,
+      "cut_price": "",
+      "has_cut_price": false,
+      "car_name": "曜夜首发两驱版",
+      "year": 2021,
+      "sale_status": 1,
+      "series_id": 4586,
+      "series_name": "ID.4 CROZZ"
+    }
+  }
+}

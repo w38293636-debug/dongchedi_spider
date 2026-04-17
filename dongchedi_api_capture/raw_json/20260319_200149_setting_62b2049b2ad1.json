@@ -1,0 +1,256 @@
+{
+  "common": {
+    "period": 5400000,
+    "alpha": "0.5",
+    "retry_count": 3,
+    "retry_interval": 2000,
+    "rgb": "000000",
+    "skip_launch": 0,
+    "use_jsb_request": 0,
+    "pre_create": 0,
+    "request_encrypt": 0,
+    "host": {
+      "cn": "https://vcs.zijieapi.com/",
+      "va": "https://vcs-va.byteoversea.com/",
+      "sg": "https://vcs-sg.byteoversea.com/",
+      "boe": "",
+      "in": ""
+    },
+    "back_up_host": {
+      "cn": "https://vcs.zijieapi.com/",
+      "va": "https://vcs-va.tiktokv.com/",
+      "sg": "https://vcs-sg.tiktokv.com/",
+      "boe": "",
+      "in": ""
+    },
+    "use_native_report": 0,
+    "use_dialog_size_v2": 1,
+    "ratio": 0,
+    "verify_use_dialog_v2": 0,
+    "identity_use_dialog_v2": 0,
+    "h5_load_retry_enable": 0,
+    "h5_load_timeout": 8000,
+    "verify_cancellable": 0,
+    "use_cache": 1,
+    "h5_verify_acc_switch": 1,
+    "h5_verify_gyro_switch": 1,
+    "sensor_update_interval": 0.05,
+    "sensor_max_num": 1200,
+    "popup_url": {
+      "cn": "https://rmc.bytedance.com/verifycenter/normal-popup"
+    }
+  },
+  "period": 0,
+  "qa": {
+    "url": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-qa/1.2.8/build/index.html",
+      "sg": "",
+      "va": ""
+    },
+    "host": {
+      "cn": "https://rc.zijieapi.com",
+      "sg": "",
+      "va": ""
+    },
+    "back_up_host": {
+      "cn": "",
+      "va": "",
+      "sg": "",
+      "boe": "",
+      "in": ""
+    },
+    "js": {},
+    "width": 300,
+    "height": 318
+  },
+  "sms": {
+    "url": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.html",
+      "sg": "",
+      "va": ""
+    },
+    "host": {
+      "cn": "https://rc.zijieapi.com",
+      "sg": "",
+      "va": ""
+    },
+    "back_up_host": {
+      "cn": "",
+      "va": "",
+      "sg": "",
+      "boe": "",
+      "in": ""
+    },
+    "js": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.js",
+      "sg": "",
+      "va": ""
+    },
+    "width": 0,
+    "height": 0
+  },
+  "self_unpunish": {
+    "url": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-unpunish/1.7.6/output/index.html",
+      "sg": "",
+      "va": ""
+    },
+    "host": {
+      "cn": "https://rc.zijieapi.com",
+      "sg": "",
+      "va": ""
+    },
+    "back_up_host": {
+      "cn": "",
+      "va": "",
+      "sg": "",
+      "boe": "",
+      "in": ""
+    },
+    "js": {},
+    "width": 0,
+    "height": 0
+  },
+  "verify": {
+    "scene_level": "p2",
+    "url": {
+      "boe": "https://rmc-boe.bytedance.net/verifycenter/captcha",
+      "cn": "https://rmc.bytedance.com/verifycenter/captcha",
+      "sg": "https://lf-rc1.yhgfb-static.com/obj/rc-client-security-sg/secsdk-captcha/2.28.11/index.html",
+      "va": "https://lf-rc1.yhgfb-static.com/obj/rc-client-security-us/secsdk-captcha/2.28.11/index.html"
+    },
+    "host": {
+      "boe": "https://boe-verify.bytedance.net/",
+      "cn": "https://verify.zijieapi.com/",
+      "in": "https://verification-va-useast2a.byteoversea.com/",
+      "sg": "https://verify-sg.byteoversea.com/",
+      "va": "https://verification-va.byteoversea.com/"
+    },
+    "back_up_host": {
+      "cn": "https://verify.zijieapi.com/",
+      "va": "https://verification-va.tiktokv.com/",
+      "sg": "https://verify-sg.tiktokv.com/",
+      "boe": "https://boe-verify.bytedance.net/",
+      "in": ""
+    },
+    "width": 300,
+    "height": 303,
+    "js": {
+      "cn": "https://lf-cdn-tos.bytescm.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js",
+      "sg": "https://lf-headquarters-sg.yhgfb-static.com/obj/static-sg/secsdk-captcha/sg/2.26.17/captcha.js",
+      "va": "https://sf16-scmcdn-va.ibytedtos.com/obj/static-us/secsdk-captcha/va/2.26.17/captcha.js"
+    },
+    "gray_url": {
+      "cn": "https://rmc.bytedance.com/verifycenter/captcha"
+    },
+    "gray_js": {
+      "cn": "https://lf-cdn-tos.bytescm.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js",
+      "sg": "https://sf16-scmcdn-sg.ibytedtos.com/obj/static-sg/secsdk-captcha/sg/2.26.18/captcha.js",
+      "va": "https://sf16-scmcdn-va.ibytedtos.com/obj/static-us/secsdk-captcha/va/2.26.18/captcha.js"
+    },
+    "js_v2": {
+      "cn": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js"
+    },
+    "gray_js_v2": {
+      "cn": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js"
+    },
+    "back_up_js_v2": {
+      "cn": [
+        "https://lf-rc2.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js",
+        "https://lf-cdn-tos.bytescm.com/obj/rc-verifycenter/verifycenter/1.0.0.287/index.js"
+      ]
+    }
+  },
+  "verify_identity": {
+    "report_url": {
+      "boe": "https://boe-verify.bytedance.net/captcha/reportIdentity",
+      "cn": "https://verify.zijieapi.com/captcha/reportIdentity"
+    }
+  },
+  "smarter_verify": {
+    "url": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-smart-captcha/0.0.8/output/app/smarter/index.html",
+      "in": "",
+      "sg": "",
+      "va": ""
+    },
+    "host": {
+      "cn": "https://verify.zijieapi.com/",
+      "in": "",
+      "sg": "",
+      "va": ""
+    },
+    "back_up_host": {
+      "cn": "https://verify.zijieapi.com/",
+      "va": "",
+      "sg": "",
+      "boe": "",
+      "in": ""
+    },
+    "js": {},
+    "width": 0,
+    "height": 0
+  },
+  "smartest_verify": {
+    "url": {
+      "cn": "https://unpkg.byted-static.com/byted/secsdk-smart-captcha/0.0.8/output/app/smartest/index.html",
+      "in": "",
+      "sg": "",
+      "va": ""
+    },
+    "host": {
+      "cn": "https://verify.zijieapi.com/",
+      "in": "",
+      "sg": "",
+      "va": ""
+    },
+    "back_up_host": {
+      "cn": "https://verify.zijieapi.com/",
+      "va": "",
+      "sg": "",
+      "boe": "",
+      "in": ""
+    },
+    "js": {},
+    "width": 0,
+    "height": 0
+  },
+  "auth": {
+    "host": {
+      "boe": "https://boe-verify.bytedance.net/",
+      "cn": "https://verify.zijieapi.com/"
+    },
+    "agreement_title": "《人脸信息处理人机识别规则》",
+    "agreement_version": "1.0.0",
+    "agreement_url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/douyin_agreement/9cbe3f57-32d8-487d-bb13-aa4691be1909.html",
+    "help_url": "https://rmc.bytedance.com/verifycenter/huoti/help",
+    "cancellable": 1,
+    "timeout": 10000,
+    "use_sec_camera": 0,
+    "use_bytenn": 1,
+    "live_dispatch_enable": 0
+  },
+  "h5_resources": [
+    {
+      "name": "captcha.zip",
+      "url": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/rmc-captcha/1.0.0.739/captcha.zip",
+      "md5": "f5a92276e6cf4ee5014f1402e53d9c49"
+    }
+  ],
+  "gray_h5_resources": [
+    {
+      "name": "captcha.zip",
+      "url": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/rmc-captcha/1.0.0.739/captcha.zip",
+      "md5": "f5a92276e6cf4ee5014f1402e53d9c49"
+    }
+  ],
+  "nocaptcha": {
+    "async_collect_time_out": 10000,
+    "collect_page_history": true,
+    "collect_page_history_pre": true,
+    "collect_touch_event": true,
+    "collect_touch_event_pre": true,
+    "report_time_out": 2000,
+    "trigger_sec_sdk": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "props": {
+    "pageProps": {
+      "rawData": {},
+      "_pageType": "no-nav full",
+      "_backToTopStyle": {
+        "zIndex": "10001"
+      },
+      "__hasUrlCity": false,
+      "is_gray": 0,
+      "has_gray": 0,
+      "clientIp": "220.200.110.60",
+      "sensitiveSeriesIdList": [
+        "8964"
+      ]
+    }
+  },
+  "page": "/auto/new_params",
+  "query": {
+    "0": "-63016",
+    "2": "-63016"
+  },
+  "buildId": "CJXwVjJSDV9-pSFdGZ3Xa",
+  "assetPrefix": "//lf3-motor.dcarstatic.com/obj/motor-fe-static/motor/pc",
+  "isFallback": false,
+  "customServer": true,
+  "gip": true,
+  "appGip": true,
+  "scriptLoader": []
+}
